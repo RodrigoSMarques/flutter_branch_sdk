@@ -11,8 +11,8 @@ Supports Android, iOS and Web.
 
 | Platform | Version | History 
 | --- |---------| ---
-| Android | 5.22.0  | [Android Version History](https://github.com/BranchMetrics/android-branch-deep-linking-attribution/releases)
-| iOS | 3.15.0  | [iOS Version History](https://github.com/BranchMetrics/ios-branch-deep-linking-attribution/releases)
+| Android | 5.22.2  | [Android Version History](https://github.com/BranchMetrics/android-branch-deep-linking-attribution/releases)
+| iOS | 3.15.1  | [iOS Version History](https://github.com/BranchMetrics/ios-branch-deep-linking-attribution/releases)
 | Web | 2.89.+  | [Web Version History](https://github.com/BranchMetrics/web-branch-deep-linking-attribution/releases)
 
 
