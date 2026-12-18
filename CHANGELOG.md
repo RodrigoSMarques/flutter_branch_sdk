@@ -1,3 +1,14 @@
+## 9.4.1
+### 🔧 Native SDK Updates
+* Updated included Branch Android SDK to exact version 5.22.2 - [Android Version History](https://github.com/BranchMetrics/android-branch-deep-linking-attribution/releases)
+  * 5.22.1: fix for a possible exception when processing the intent.
+  * 5.22.2: restores the Branch-generated anonymous ID and sends it as `custom_vendor_id` (except at attribution level `NONE`). Devices that ran 5.22.0 or 5.22.1 get a new anonymous ID.
+* Updated included Branch iOS SDK (CocoaPods `BranchSDK` and Swift Package Manager `ios-branch-sdk-spm`) to exact version 3.15.1 - [iOS Version History](https://github.com/BranchMetrics/ios-branch-deep-linking-attribution/releases)
+  * 3.15.1: sends the Branch anonymous ID as `custom_vendor_id` and adds the Meta SDK to `operational_metrics.linked_frameworks`.
+
+### 📖 Documentation
+* Updated `README.md` native SDK version table with the Android SDK 5.22.2 and iOS SDK 3.15.1.
+
 ## 9.4.0
 ### 🔧 Native SDK Updates
 * Updated included Branch Android SDK to exact version 5.22.0 - [Android Version History](https://github.com/BranchMetrics/android-branch-deep-linking-attribution/releases)

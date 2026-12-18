@@ -5,8 +5,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/BranchMetrics/ios-branch-sdk-spm",
       "state" : {
-        "revision" : "7e692282f8a66efef2216d2bb4000026db51f396",
-        "version" : "3.15.0"
+        "revision" : "f9036b6e5c0247ca2098bbcfc6f52a3edf0d5619 commit",
+        "version" : "3.15.1"
       }
     }
   ],

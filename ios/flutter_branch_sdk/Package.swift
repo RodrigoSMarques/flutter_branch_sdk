@@ -12,7 +12,7 @@ let package = Package(
         .library(name: "flutter-branch-sdk", targets: ["flutter_branch_sdk"])
     ],
     dependencies: [
-      .package(url: "https://github.com/BranchMetrics/ios-branch-sdk-spm", exact: "3.15.0")
+      .package(url: "https://github.com/BranchMetrics/ios-branch-sdk-spm", exact: "3.15.1")
     ],
     targets: [
         .target(
